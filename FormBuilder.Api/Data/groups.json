@@ -1,0 +1,43 @@
+[
+  {
+    "id": "57f393a3-495b-445b-bbfd-24656bc5fc5a",
+    "name": "admins",
+    "description": "Tum sistem yoneticileri",
+    "memberUsernames": [
+      "admin"
+    ]
+  },
+  {
+    "id": "9294941c-8791-4521-9afc-33d3af252c78",
+    "name": "crm-team",
+    "description": "CRM ekip uyeleri",
+    "memberUsernames": [
+      "selin",
+      "support"
+    ]
+  },
+  {
+    "id": "8b98d648-bb8b-4451-9f7d-e5554dde80db",
+    "name": "ops-team",
+    "description": "Operasyon ve destek",
+    "memberUsernames": [
+      "support"
+    ]
+  },
+  {
+    "id": "f898243c-7e8f-47be-8d56-4438f013b7ab",
+    "name": "hr-team",
+    "description": "IK ekip uyeleri",
+    "memberUsernames": [
+      "murat"
+    ]
+  },
+  {
+    "id": "17dbafb6-ac86-44b5-8810-94ec20174394",
+    "name": "ik",
+    "description": "",
+    "memberUsernames": [
+      "ibrahim"
+    ]
+  }
+]

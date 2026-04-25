@@ -1,0 +1,37 @@
+[
+  {
+    "id": "e8f4a8c8-80d4-48c7-87da-2b5447db6181",
+    "formId": "4fe3199c-a083-4e77-8f6e-b955560f36b8",
+    "formSlug": "musteri-talep-formu",
+    "submittedAtUtc": "2026-04-23T10:15:00+00:00",
+    "values": {
+      "fullName": "Ayse Yilmaz",
+      "projectType": "dashboard",
+      "notes": "Yonetim paneli ve rol bazli yetki ihtiyacimiz var."
+    }
+  },
+  {
+    "id": "20a40916-f666-4f62-9176-66d358d44d01",
+    "formId": "8d0dddf5-0f25-46f4-bc66-1f2f8f1db7f9",
+    "formSlug": "ik-basvuru-formu",
+    "submittedAtUtc": "2026-04-24T08:45:00+00:00",
+    "values": {
+      "candidateName": "Mehmet Demir",
+      "experienceYear": "5",
+      "workModel": "hybrid"
+    }
+  },
+  {
+    "id": "c16f987f-7290-4a55-bcf9-3d48ba406e29",
+    "formId": "363bc863-3649-4811-bca6-52109700d373",
+    "formSlug": "yeni-form",
+    "submittedAtUtc": "2026-04-25T11:04:20.5117061+00:00",
+    "values": {
+      "metin-alani": "",
+      "aciklama": "",
+      "sayi": "",
+      "tarih": "2026-04-21",
+      "secim": ""
+    }
+  }
+]

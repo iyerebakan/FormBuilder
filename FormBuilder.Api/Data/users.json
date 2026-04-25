@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6a4ee2f0-38f2-4558-80b7-571afeaf9968",
+    "username": "admin",
+    "password": "123456",
+    "displayName": "System Admin"
+  },
+  {
+    "id": "d16dc9b8-6079-4b98-a7d7-973561f3f523",
+    "username": "selin",
+    "password": "123456",
+    "displayName": "Selin Kaya"
+  },
+  {
+    "id": "73fa0497-39b5-4687-af31-d9f3104e2e74",
+    "username": "murat",
+    "password": "123456",
+    "displayName": "Murat Yildiz"
+  },
+  {
+    "id": "1a33318f-6862-427e-89db-ca9342c15e3d",
+    "username": "support",
+    "password": "123456",
+    "displayName": "Support Agent"
+  },
+  {
+    "id": "59112f84-9cec-4141-a7c9-f9656a854b82",
+    "username": "ibrahim",
+    "password": "123456",
+    "displayName": "yerebakan"
+  }
+]

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FormBuilder.Domain/FormBuilder.Domain.csproj" />
+  <Project Path="FormBuilder.Application/FormBuilder.Application.csproj" />
+  <Project Path="FormBuilder.Infrastructure/FormBuilder.Infrastructure.csproj" />
+  <Project Path="FormBuilder.Api/FormBuilder.Api.csproj" />
+</Solution>

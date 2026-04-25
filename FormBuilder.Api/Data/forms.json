@@ -1,0 +1,643 @@
+[
+  {
+    "id": "4fe3199c-a083-4e77-8f6e-b955560f36b8",
+    "projectId": "11111111-1111-1111-1111-111111111111",
+    "projectName": "CRM Donusum Projesi",
+    "name": "Musteri Talep Formu",
+    "slug": "musteri-talep-formu",
+    "description": "Satistan once hizli briefing toplamak icin kullanilir.",
+    "submitLabel": "Talebi Gonder",
+    "authorizedUsers": [],
+    "authorizedGroups": [
+      "admins",
+      "crm-team",
+      "ops-team"
+    ],
+    "createdAtUtc": "2026-04-24T06:25:00+00:00",
+    "updatedAtUtc": "2026-04-24T06:25:00+00:00",
+    "components": [
+      {
+        "id": "6e89dcd9-67c3-40ec-8bd4-04e86f8d07c4",
+        "type": "text",
+        "key": "fullName",
+        "label": "Ad Soyad",
+        "placeholder": "Ornek: Ayse Yilmaz",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": 100,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "a3509bfc-c610-4f15-9e6b-0f5da1ab6b42",
+        "type": "select",
+        "key": "projectType",
+        "label": "Proje Tipi",
+        "placeholder": "",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "20960a18-60cb-4b4e-8505-63ca9bd24389",
+            "label": "Landing Page",
+            "value": "landing-page"
+          },
+          {
+            "id": "25d80782-6d10-4105-baca-2585ddfd5530",
+            "label": "Dashboard",
+            "value": "dashboard"
+          },
+          {
+            "id": "0c3931b1-c17a-4a6a-b211-927b65b5c541",
+            "label": "E-Ticaret",
+            "value": "ecommerce"
+          }
+        ]
+      },
+      {
+        "id": "c6cd35b1-372d-4966-b4f7-317c5e4cf50c",
+        "type": "textarea",
+        "key": "notes",
+        "label": "Ihtiyac Detayi",
+        "placeholder": "Beklentilerinizi yazin",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": 20,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "8d0dddf5-0f25-46f4-bc66-1f2f8f1db7f9",
+    "projectId": "22222222-2222-2222-2222-222222222222",
+    "projectName": "IK Surecleri",
+    "name": "Insan Kaynaklari Basvuru Formu",
+    "slug": "ik-basvuru-formu",
+    "description": "Adaylardan temel bilgileri toplamak icin kullanilir.",
+    "submitLabel": "Basvuruyu Gonder",
+    "authorizedUsers": [
+      "ibrahim"
+    ],
+    "authorizedGroups": [
+      "admins",
+      "hr-team"
+    ],
+    "createdAtUtc": "2026-04-24T06:30:00+00:00",
+    "updatedAtUtc": "2026-04-25T13:29:34.0026404+00:00",
+    "components": [
+      {
+        "id": "7993c714-82a2-4560-b216-3f6fd2fce68b",
+        "type": "text",
+        "key": "candidatename",
+        "label": "Aday Adi",
+        "placeholder": "Ornek: Mehmet Demir",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": 100,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "d81fbd02-4f9d-4dc7-8efa-ee28f7dc27d3",
+        "type": "number",
+        "key": "experienceyear",
+        "label": "Deneyim Yili",
+        "placeholder": "Ornek: 5",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": 0,
+        "maxValue": 30,
+        "options": []
+      },
+      {
+        "id": "34fa2fe4-4743-4d89-8210-0bb45f3c9e77",
+        "type": "radio",
+        "key": "workmodel",
+        "label": "Calisma Modeli",
+        "placeholder": "",
+        "helpText": "",
+        "required": true,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "1a7cc62b-fcfd-4d51-ba0f-d3a3ae471644",
+            "label": "Uzaktan",
+            "value": "remote"
+          },
+          {
+            "id": "1f55330a-0a1a-4efa-a749-8ffb4b3b3cba",
+            "label": "Hibrit",
+            "value": "hybrid"
+          },
+          {
+            "id": "3d75f7c0-2dc9-45e8-b4c5-ad71497c8cb7",
+            "label": "Ofis",
+            "value": "onsite"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f743f62a-1f1f-4f5f-b01e-c617c7cfd5f1",
+    "projectId": "11111111-1111-1111-1111-111111111111",
+    "projectName": "CRM Donusum Projesi",
+    "name": "Destek Talebi Formu",
+    "slug": "destek-talebi-formu",
+    "description": "Canliya gecis sonrasi destek taleplerini toplar.",
+    "submitLabel": "Talep Olustur",
+    "authorizedUsers": [],
+    "authorizedGroups": [
+      "admins",
+      "crm-team",
+      "ops-team"
+    ],
+    "createdAtUtc": "2026-04-24T07:00:00+00:00",
+    "updatedAtUtc": "2026-04-24T07:00:00+00:00",
+    "components": [
+      {
+        "id": "b95f3781-b2cc-433e-96d9-5a23e94cc1e0",
+        "type": "text",
+        "key": "companyName",
+        "label": "Firma Adi",
+        "placeholder": "Ornek: Acme",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "dd30c39d-2251-4f39-b5d3-c39276574af4",
+        "type": "select",
+        "key": "priority",
+        "label": "Oncelik",
+        "placeholder": "",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "44ec6f2a-ed95-4c5f-8840-1045b1c8e7a1",
+            "label": "Dusuk",
+            "value": "low"
+          },
+          {
+            "id": "3ed50839-6c79-41d2-8786-d10bf23b8c13",
+            "label": "Orta",
+            "value": "medium"
+          },
+          {
+            "id": "6655f7f8-3250-4db0-acf3-ec804e662a36",
+            "label": "Yuksek",
+            "value": "high"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "363bc863-3649-4811-bca6-52109700d373",
+    "projectId": "41fb7be0-32fa-435d-b059-7d3a98cbe802",
+    "projectName": "Maykman",
+    "name": "Maykman Sipari\u015Fler",
+    "slug": "yeni-form",
+    "description": "Sipari\u015Fler gelecek",
+    "submitLabel": "Gonder",
+    "authorizedUsers": [
+      "selin"
+    ],
+    "authorizedGroups": [],
+    "createdAtUtc": "2026-04-25T11:00:46.1364173+00:00",
+    "updatedAtUtc": "2026-04-25T11:00:46.1364173+00:00",
+    "components": [
+      {
+        "id": "579b5b74-9cfd-4a23-abbb-b786660e8e03",
+        "type": "text",
+        "key": "metin-alani",
+        "label": "Metin Alani",
+        "placeholder": "Kullaniciya gosterilecek ipucu",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "cff11242-d263-4bad-adce-68b6e4d08a60",
+        "type": "textarea",
+        "key": "aciklama",
+        "label": "Aciklama",
+        "placeholder": "Kullaniciya gosterilecek ipucu",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "ef44d282-7c74-41ba-8301-4b37cfc89e63",
+        "type": "number",
+        "key": "sayi",
+        "label": "Sayi",
+        "placeholder": "Kullaniciya gosterilecek ipucu",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "b313e3ca-76f8-4e61-8d05-861b51231353",
+        "type": "date",
+        "key": "tarih",
+        "label": "Tarih",
+        "placeholder": "",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "014cc5b8-0109-45ba-b3ba-99a87ea8eafd",
+        "type": "select",
+        "key": "secim",
+        "label": "Secim",
+        "placeholder": "",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "2b4e7a02-f18d-4e08-a545-8f482b164095",
+            "label": "deneme",
+            "value": "test"
+          },
+          {
+            "id": "c9399bb6-fefa-4650-9f63-b6950c66f254",
+            "label": "test",
+            "value": "deneme"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b8e5d887-2aec-482a-bd05-a06f7f52909a",
+    "projectId": "27a69e3b-631c-448c-b18a-9915af39613b",
+    "projectName": "Yeni Proje",
+    "name": "Yeni Form",
+    "slug": "yeni-form",
+    "description": "",
+    "submitLabel": "Gonder",
+    "authorizedUsers": [
+      "selin"
+    ],
+    "authorizedGroups": [],
+    "createdAtUtc": "2026-04-25T11:04:39.8845513+00:00",
+    "updatedAtUtc": "2026-04-25T11:05:09.1988581+00:00",
+    "components": [
+      {
+        "id": "7528ce27-d04c-4ff7-8634-0dd09d98b934",
+        "type": "text",
+        "key": "metin-alani",
+        "label": "Metin Alani",
+        "placeholder": "Kullaniciya gosterilecek ipucu",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "014891bc-6115-4608-ba07-ef53dea1e254",
+        "type": "textarea",
+        "key": "aciklama",
+        "label": "Aciklama",
+        "placeholder": "Kullaniciya gosterilecek ipucu",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "f48bc5e7-b2da-43dd-9ea3-7242148ca579",
+        "type": "number",
+        "key": "sayi",
+        "label": "Sayi",
+        "placeholder": "Kullaniciya gosterilecek ipucu",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "b91be470-5bc4-47ef-a6f5-278a91008e25",
+        "type": "date",
+        "key": "tarih",
+        "label": "Tarih",
+        "placeholder": "",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "46bb9239-5cc9-4e6c-8320-6e6f41f033c8",
+        "type": "select",
+        "key": "secim",
+        "label": "Secim",
+        "placeholder": "",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "2fc084b8-1b31-4578-a457-53b340e65e46",
+            "label": "Secenek 1",
+            "value": "secenek-1"
+          },
+          {
+            "id": "d65e4aa7-39e1-4b5a-bdb4-1147d077603b",
+            "label": "Secenek 2",
+            "value": "secenek-2"
+          }
+        ]
+      },
+      {
+        "id": "a09e25e5-0b48-453b-885e-48840b0509be",
+        "type": "radio",
+        "key": "tekli-secim",
+        "label": "Tekli Secim",
+        "placeholder": "",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "ab5ed8c2-a8a8-4ec5-8245-4d479ee8e335",
+            "label": "Secenek 1",
+            "value": "secenek-1"
+          },
+          {
+            "id": "40963e8f-6ce6-41b4-88a6-519918b68207",
+            "label": "Secenek 2",
+            "value": "secenek-2"
+          }
+        ]
+      },
+      {
+        "id": "09d36a4b-46e2-40cd-9c97-56e8316f3c79",
+        "type": "checkbox",
+        "key": "kosullari-kabul-ediyorum",
+        "label": "Kosullari kabul ediyorum",
+        "placeholder": "",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "90e6d95d-9cef-4cf6-b692-b02169762538",
+    "projectId": "33333333-3333-3333-3333-333333333333",
+    "projectName": "Satin Alma Portali",
+    "name": "Tedarikci Onay Formu",
+    "slug": "tedarikci-onay-formu",
+    "description": "Yeni tedarikci adaylarini satin alma surecine almadan once toplamak icin kullanilir.",
+    "submitLabel": "Onaya Gonder",
+    "authorizedUsers": [],
+    "authorizedGroups": [
+      "admins",
+      "ops-team"
+    ],
+    "createdAtUtc": "2026-04-25T12:00:00+00:00",
+    "updatedAtUtc": "2026-04-25T12:00:00+00:00",
+    "components": [
+      {
+        "id": "18fe342d-985c-48d0-bcd4-8a92d518d269",
+        "type": "text",
+        "key": "firma-unvani",
+        "label": "Firma Unvani",
+        "placeholder": "Ornek: Atlas Teknoloji",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": 120,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "2db02a3a-dcb8-4518-a17d-7f378f9d4f52",
+        "type": "number",
+        "key": "yillik-ciro",
+        "label": "Yillik Ciro",
+        "placeholder": "Ornek: 2500000",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": 0,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "7b7913d6-0c70-4f83-8ae7-0a5c5f3adc67",
+        "type": "textarea",
+        "key": "referans-bilgisi",
+        "label": "Referans Bilgisi",
+        "placeholder": "Daha once calistiginiz markalari yazin",
+        "helpText": "",
+        "required": false,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": 20,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      }
+    ]
+  },
+  {
+    "id": "f5b0f7b3-47ea-46bc-bf1f-c4296fbb3ff5",
+    "projectId": "44444444-4444-4444-4444-444444444444",
+    "projectName": "Saha Operasyonlari",
+    "name": "Servis Cikis Formu",
+    "slug": "servis-cikis-formu",
+    "description": "Sahaya giden ekiplerin operasyon onceki bilgilerini toplar.",
+    "submitLabel": "Kaydi Baslat",
+    "authorizedUsers": [],
+    "authorizedGroups": [
+      "admins",
+      "ops-team"
+    ],
+    "createdAtUtc": "2026-04-25T12:05:00+00:00",
+    "updatedAtUtc": "2026-04-25T12:05:00+00:00",
+    "components": [
+      {
+        "id": "48a2d575-2941-4517-a723-c73c6b33bc81",
+        "type": "text",
+        "key": "ekip-lideri",
+        "label": "Ekip Lideri",
+        "placeholder": "Ornek: Ahmet Can",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": 100,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "2e1ef6a3-0c48-4faf-ad7d-fc846c54cbef",
+        "type": "date",
+        "key": "planlanan-tarih",
+        "label": "Planlanan Tarih",
+        "placeholder": "",
+        "helpText": "",
+        "required": true,
+        "width": 6,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": []
+      },
+      {
+        "id": "8811bf18-426a-44af-9397-415d40a0a6e7",
+        "type": "radio",
+        "key": "servis-turu",
+        "label": "Servis Turu",
+        "placeholder": "",
+        "helpText": "",
+        "required": true,
+        "width": 12,
+        "defaultValue": "",
+        "minLength": null,
+        "maxLength": null,
+        "minValue": null,
+        "maxValue": null,
+        "options": [
+          {
+            "id": "00d8b770-7165-4da6-ba5d-ef8fc235b058",
+            "label": "Kurulum",
+            "value": "kurulum"
+          },
+          {
+            "id": "831fb626-c0b0-40dd-a7e8-fea506671f69",
+            "label": "Bakim",
+            "value": "bakim"
+          },
+          {
+            "id": "622d6c4d-8d9f-4ec8-8ef5-cfe9b22a5e20",
+            "label": "Ariza",
+            "value": "ariza"
+          }
+        ]
+      }
+    ]
+  }
+]
